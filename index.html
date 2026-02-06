@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inicio Iglesia - Moderno (V2)</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#135bec",
+                        "background-light": "#f6f6f8",
+                        "background-dark": "#101622",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+<!-- Top Navigation Bar -->
+<nav class="sticky top-0 z-50 flex items-center justify-between px-6 py-4 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-1.5 rounded-lg text-white">
+<span class="material-symbols-outlined text-2xl">church</span>
+</div>
+<span class="font-bold text-lg tracking-tight">ICV</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-slate-600 dark:text-slate-400">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="bg-primary/10 dark:bg-primary/20 text-primary p-2 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-xl">person</span>
+</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full aspect-[4/5] overflow-hidden flex flex-col justify-end">
+<div class="absolute inset-0 z-0">
+<img alt="People worshipping together" class="w-full h-full object-cover" data-alt="Group of people with hands raised in worship service" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOLB-fe2S78ez4LSO8UHZ4cj6BlCJRU-oLdON6dtBsS5PIGXwj1t34A6IRvZ5J2QEitQU7lKfU4YjfghNi_mtDXmtwIxYQoHrFeGxKkmv_KbvBls5kjA5yKC1bfsDldNPjjdDF-GHGRmgkax1lhSz4w2qbF9uJpkquiPsXlA_Ye8e-dgb6iBDE982VOotJUk5Tgsvxwr9r8jqyAa-QfFAJtp4XgqXxkmixtUF76lnIVs4hASypTQsg5leIKDC_lJnKA_KRYY0HI9Lt"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
+</div>
+<div class="relative z-10 px-6 pb-10 flex flex-col items-center text-center gap-4">
+<div class="flex items-center gap-2 bg-red-600 px-3 py-1 rounded-full mb-2">
+<span class="block w-2 h-2 rounded-full bg-white animate-pulse"></span>
+<span class="text-white text-[10px] font-bold tracking-widest uppercase">En Vivo Ahora</span>
+</div>
+<h1 class="text-white text-4xl font-extrabold leading-tight">Bienvenido a Canteranos de Dios</h1>
+<p class="text-white/80 text-base max-w-[280px]">Únete a nosotros todos los viernes y sábados a partir de las 8:00 pm.</p>
+<a href="https://t.me/+L_5Dkw1LgPQ4MzYx" target="_blank" class="w-full">
+  <button class="mt-2 w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-xl flex items-center justify-center gap-3 shadow-lg shadow-primary/30 transition-all">
+    <span class="material-symbols-outlined">play_circle</span>
+    Ver Transmisión en Vivo
+  </button>
+</a>
+</div>
+</header>
+<!-- Daily Verse Widget -->
+<section class="px-6 -mt-6 relative z-20">
+<div class="bg-white dark:bg-slate-900 p-6 rounded-2xl shadow-xl shadow-black/5 border border-primary/5">
+<div class="flex justify-between items-center mb-4">
+<span class="text-[10px] font-bold tracking-widest text-primary uppercase">Versículo del Día</span>
+<button class="text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg">share</span>
+</button>
+</div>
+<p class="text-xl font-medium leading-relaxed italic text-slate-800 dark:text-slate-200">
+                "Todo lo puedo en Cristo que me fortalece."
+            </p>
+<p class="mt-3 text-sm font-bold text-slate-500">Filipenses 4:13</p>
+</div>
+</section>
+<!-- Quick Actions -->
+<section class="px-6 py-8 flex justify-between items-center gap-4">
+<button class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-14 h-14 bg-primary/10 dark:bg-primary/20 text-primary rounded-2xl flex items-center justify-center transition-transform group-active:scale-95">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+</div>
+<span class="text-xs font-semibold">Ofrendar</span>
+</button>
+<button class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-14 h-14 bg-primary/10 dark:bg-primary/20 text-primary rounded-2xl flex items-center justify-center transition-transform group-active:scale-95">
+<span class="material-symbols-outlined text-2xl">event</span>
+</div>
+<span class="text-xs font-semibold">Eventos</span>
+</button>
+<button class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-14 h-14 bg-primary/10 dark:bg-primary/20 text-primary rounded-2xl flex items-center justify-center transition-transform group-active:scale-95">
+<span class="material-symbols-outlined text-2xl">location_on</span>
+</div>
+<span class="text-xs font-semibold">Sedes</span>
+</button>
+<button class="flex flex-col items-center gap-2 flex-1 group">
+<div class="w-14 h-14 bg-primary/10 dark:bg-primary/20 text-primary rounded-2xl flex items-center justify-center transition-transform group-active:scale-95">
+<span class="material-symbols-outlined text-2xl">menu_book</span>
+</div>
+<span class="text-xs font-semibold">Biblia</span>
+</button>
+</section>
+<!-- Ministries Section -->
+<section class="py-4">
+<div class="flex justify-between items-center px-6 mb-4">
+<h2 class="text-xl font-bold">Nuestros Ministerios</h2>
+<button class="text-primary text-sm font-semibold">Ver todos</button>
+</div>
+<div class="flex overflow-x-auto px-6 gap-4 hide-scrollbar">
+<!-- Kids -->
+<div class="flex-shrink-0 w-64 rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800">
+<div class="h-40 relative">
+<img alt="Kids ministry" class="w-full h-full object-cover" data-alt="Children playing and learning in a bright room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCqsd5sQ03ZoXBF5zkD8S_1HNLMzk6FPL5RFB4Yv-zK68aslks7UZu6632YkgS39dfmvM586TkBhvhlLLcbuSY7rX16HIhiMk_egMgraxyo1uHebpQ5Q2m8ex936W-H8zK2rU5owipRS1_qpd36FH3FWsXAKll2eF5i7HBYOnCjWposfP5T-VJTLZEvK0NLf2-TQWoW2O4SfhnZ5-BvNE3kTMroSLGMCI4KbUSyY54ARwitz5TCopagzlIU8AIDU_7A9Q3sMaxOjmW7"/>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-base">Niños (ICV Kids)</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Fe, diversión y amigos.</p>
+</div>
+</div>
+<!-- Youth -->
+<div class="flex-shrink-0 w-64 rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800">
+<div class="h-40 relative">
+<img alt="Youth ministry" class="w-full h-full object-cover" data-alt="Young adults talking and laughing together outdoors" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVM--VUKjJJ3Z6i1z-B7pQ6hPSpuQm8lTkcyulxyVUq2b1eU7r-6x7mFgtk5EDnRn5tfBc1wRXt1j-k2JztJQDt7rRDHMclWqQe4qX5XoQAnXm9tBKPQ98tOBxGQlpEzWPCy1jorlMCDynchx6nlWeLH46CoY8GCGFjHbv9sNZ4EM0v13clyEp_zpHlJ5QaQCoIwZV2-hLkKlrjX6qxIGh2FRclKJB9cuuu1u7WSy_uYrTq9bOodd06nL4kx5CKeQpJ5WUQ0_AONV4"/>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-base">Jóvenes</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Empoderando a la nueva generación.</p>
+</div>
+</div>
+<!-- Missions -->
+<div class="flex-shrink-0 w-64 rounded-2xl overflow-hidden bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800">
+<div class="h-40 relative">
+<img alt="Missions" class="w-full h-full object-cover" data-alt="Group of volunteers working on a community project" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKrr5RuhfrC-HSTGSo1Lxrd9fNqvBgWl_lXQdbi7B3NVNsxL--8oQ4bJL0-BzLXW5CqYV_kDC4tZ2DGXA2gRtwAvrHwsXgdW5XPpf8vMkK4GytuxjiSkNJiPHP8NgODzk2TLJoVF-5f8-_wNGpIZQvJ2KcFfaGO-MFnFdFGej8L2fv9nABF_AlZu9iR1fiE1fnNQQLC7-orluYnDa8_O4w4ljdaBJnoq-p5LQI7wg5LRwba9MbARPY0rDIYw62PMWh3xBk5EkuEG5A"/>
+</div>
+<div class="p-4">
+<h3 class="font-bold text-base">Misiones</h3>
+<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Alcanzando al mundo entero.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Prayer Request Section -->
+<section class="px-6 py-10">
+<div class="bg-primary rounded-3xl p-8 text-white relative overflow-hidden">
+<!-- Decorative circle -->
+<div class="absolute -top-10 -right-10 w-40 h-40 bg-white/10 rounded-full"></div>
+<div class="relative z-10">
+<h2 class="text-2xl font-bold mb-2">¿Cómo podemos orar por ti?</h2>
+<p class="text-white/80 text-sm mb-6">Nuestro equipo pastoral está listo para interceder por tus necesidades.</p>
+<form class="space-y-4" onsubmit="event.preventDefault()">
+<textarea class="w-full bg-white/20 border-none rounded-xl placeholder:text-white/50 text-white focus:ring-2 focus:ring-white/30 text-sm" placeholder="Escribe tu petición aquí..." rows="3"></textarea>
+<button class="w-full bg-white text-primary font-bold py-3 rounded-xl hover:bg-slate-100 transition-colors">
+                        Enviar Petición
+                    </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Upcoming Events -->
+<section class="px-6 pb-24">
+<h2 class="text-xl font-bold mb-4">Próximos Eventos</h2>
+<div class="space-y-4">
+<div class="flex gap-4 items-center bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="flex flex-col items-center justify-center bg-primary/10 dark:bg-primary/20 text-primary w-14 h-14 rounded-lg shrink-0">
+<span class="text-xs font-bold uppercase">Oct</span>
+<span class="text-lg font-black leading-none">24</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Noche de Adoración</h4>
+<p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">schedule</span> 19:00 hrs
+                    </p>
+</div>
+<button class="text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+<div class="flex gap-4 items-center bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-100 dark:border-slate-800">
+<div class="flex flex-col items-center justify-center bg-primary/10 dark:bg-primary/20 text-primary w-14 h-14 rounded-lg shrink-0">
+<span class="text-xs font-bold uppercase">Oct</span>
+<span class="text-lg font-black leading-none">27</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-sm">Cena Familiar</h4>
+<p class="text-xs text-slate-500 mt-1 flex items-center gap-1">
+<span class="material-symbols-outlined text-xs">schedule</span> 14:00 hrs
+                    </p>
+</div>
+<button class="text-slate-400">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Bottom Navigation Bar -->
+<footer class="fixed bottom-0 left-0 right-0 z-50 bg-white/95 dark:bg-background-dark/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-6 py-3">
+<div class="flex justify-between items-center max-w-md mx-auto">
+<button class="flex flex-col items-center text-primary">
+<span class="material-symbols-outlined font-variation-fill">home</span>
+<span class="text-[10px] font-bold mt-1">Inicio</span>
+</button>
+<button class="flex flex-col items-center text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="text-[10px] font-bold mt-1">Calendario</span>
+</button>
+<button class="flex flex-col items-center text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">groups</span>
+<span class="text-[10px] font-bold mt-1">Grupos</span>
+</button>
+<button class="flex flex-col items-center text-slate-400 hover:text-primary transition-colors">
+<span class="material-symbols-outlined">settings</span>
+<span class="text-[10px] font-bold mt-1">Ajustes</span>
+</button>
+</div>
+</footer>
+</body></html>
